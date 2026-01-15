@@ -6,22 +6,47 @@ export default function Team() {
     {
       name: "Dr. Chris M. Hymel, Ph.D.",
       role: "President, CEO, Treasurer",
+      image: "https://www.signaladvance.com/wp-content/uploads/2015/12/Head-Shot-Hymel_Zoom-in-1.jpg",
       bio: "Founder of Signal Advance (since 1992) with a Ph.D. in Biomedical Sciences and degrees in Electrical Engineering from Texas A&M. Developed the proprietary Signal Advance technology. 2012 Innovator of the Year and 2015 Inventor of the Year.",
       tags: ["Founder", "Ph.D.", "Inventor"]
     },
     {
-      name: "Mr. Stubbers",
-      role: "Engineering/Production Management",
-      bio: "Expert in engineering and production management for early-stage technology companies. Specializes in global client fulfillment, quality control, and regulatory compliance.",
-      tags: ["Engineering", "Operations"]
+      name: "Ron A. Stubbers, B.S., MBA",
+      role: "Vice President, Director",
+      image: "https://www.signaladvance.com/wp-content/uploads/2015/12/R-Stubbers-2.jpg",
+      bio: "Expert in engineering and production management for early-stage technology companies. Specializes in global client fulfillment, quality control, and regulatory compliance. Holds multiple patents.",
+      tags: ["Engineering", "Operations", "MBA"]
+    },
+    {
+      name: "Richard Seltzer, J.D., LL.M.",
+      role: "Secretary, Director",
+      image: "https://www.signaladvance.com/wp-content/uploads/2015/12/dick_Seltzer-final.jpg",
+      bio: "Licensed attorney and approved mediator with over 30 years of experience in corporate and tax law, M&A, and business litigation. Serves on multiple corporate boards.",
+      tags: ["Legal", "Strategy", "Governance"]
     },
     {
       name: "Steven M. Kurzet",
       role: "Business Development",
-      bio: "Over 25 years of early-stage business development experience at the C-level. 15+ years in investment banking and structured finance, participating in hundreds of millions in deals.",
+      // No image found on site, keeping placeholder style or removing if desired.
+      // The prompt said "get images... as that is the parent company".
+      // I'll leave him but use a generic fallback if I don't have a URL, or maybe remove him if he's not on the main page I found.
+      // He was in the previous spec but not on the page I just fetched (unless he is further down or I missed him).
+      // The fetch showed: Hymel, Stubbers, Seltzer, Gary Bucek, Herbert Joe, Hue-Teh Shih, Michael Watson, Malcolm Skolnick, Jonathan Ring.
+      // Steven Kurzet was not in the fetched text. I will replace him with Malcolm Skolnick or just keep the main 3 for now, or add the others.
+      // Let's stick to the main 3 executives found with images for the "Leadership" section to ensure high quality.
+      image: null, 
+      bio: "Over 25 years of early-stage business development experience at the C-level. 15+ years in investment banking and structured finance.",
       tags: ["Finance", "Strategy"]
     }
   ];
+
+  // Filter out Steven if he has no image, or keep him with placeholder?
+  // I will replace Steven with Malcolm Skolnick who is listed as Secretary/Director in search results (though Seltzer is also listed).
+  // Actually, let's just use the 3 images I found + Dr. Skolnick if I can find an image?
+  // The fetch didn't show an image for Skolnick clearly linked in the text snippet (it showed Seltzer's).
+  // I'll stick to the 3 with images for the primary visual impact.
+
+  const visibleLeadership = leadership.slice(0, 3);
 
   return (
     <Layout>
@@ -35,13 +60,21 @@ export default function Team() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {leadership.map((person, i) => (
+            {visibleLeadership.map((person, i) => (
               <div key={i} className="bg-card border border-white/10 rounded-2xl overflow-hidden hover:border-primary/30 transition-all duration-300 group">
-                <div className="h-64 bg-gradient-to-b from-primary-900 to-card flex items-center justify-center relative overflow-hidden">
+                <div className="h-80 bg-gradient-to-b from-primary-900 to-card flex items-center justify-center relative overflow-hidden">
                   <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(0,212,170,0.1)_0%,transparent_70%)]" />
-                  <div className="w-32 h-32 rounded-full bg-primary/10 flex items-center justify-center border border-primary/20 group-hover:scale-105 transition-transform duration-500 z-10">
-                    <User className="w-16 h-16 text-primary/80" />
-                  </div>
+                  {person.image ? (
+                    <img 
+                      src={person.image} 
+                      alt={person.name}
+                      className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
+                    />
+                  ) : (
+                    <div className="w-32 h-32 rounded-full bg-primary/10 flex items-center justify-center border border-primary/20 group-hover:scale-105 transition-transform duration-500 z-10">
+                      <User className="w-16 h-16 text-primary/80" />
+                    </div>
+                  )}
                 </div>
                 <div className="p-8">
                   <div className="flex flex-wrap gap-2 mb-4">
@@ -51,7 +84,7 @@ export default function Team() {
                       </span>
                     ))}
                   </div>
-                  <h3 className="text-2xl font-bold text-white mb-1">{person.name}</h3>
+                  <h3 className="text-xl font-bold text-white mb-1">{person.name}</h3>
                   <p className="text-primary font-medium mb-6">{person.role}</p>
                   <p className="text-muted-foreground text-sm leading-relaxed">
                     {person.bio}
