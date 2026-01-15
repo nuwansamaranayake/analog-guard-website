@@ -9,6 +9,8 @@ import Team from "@/pages/Team";
 import Contact from "@/pages/Contact";
 import Solutions from "@/pages/Solutions";
 import UseCases from "@/pages/UseCases";
+import News from "@/pages/News";
+import HowItWorks from "@/pages/HowItWorks";
 
 function Router() {
   return (
@@ -18,6 +20,8 @@ function Router() {
       <Route path="/contact" component={Contact} />
       <Route path="/solutions" component={Solutions} />
       <Route path="/use-cases" component={UseCases} />
+      <Route path="/news" component={News} />
+      <Route path="/how-it-works" component={HowItWorks} />
       <Route component={NotFound} />
     </Switch>
   );

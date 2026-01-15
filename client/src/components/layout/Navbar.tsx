@@ -28,8 +28,8 @@ export function Navbar() {
 
   const navLinks = [
     { name: "How It Works", href: "/how-it-works" },
-    { name: "Use Cases", href: "/use-cases" },
     { name: "Solutions", href: "/solutions" },
+    { name: "News", href: "/news" },
     { name: "Company", href: "/company/team" }, // Pointing to team for now
   ];
 
