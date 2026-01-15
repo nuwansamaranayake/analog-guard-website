@@ -70,11 +70,11 @@ export function Navbar() {
               </Link>
             ))}
           </div>
-          <Link href="/request-demo">
+          <Link href="/contact">
             <Button
               className="bg-primary text-primary-foreground hover:bg-primary/90 font-semibold shadow-[0_0_15px_rgba(0,212,170,0.3)] hover:shadow-[0_0_25px_rgba(0,212,170,0.5)] transition-all duration-300"
             >
-              Request Demo
+              Contact Us
             </Button>
           </Link>
         </div>
@@ -101,9 +101,9 @@ export function Navbar() {
               {link.name}
             </Link>
           ))}
-          <Link href="/request-demo">
+          <Link href="/contact">
             <Button className="w-full mt-4 bg-primary text-primary-foreground">
-              Request Demo
+              Contact Us
             </Button>
           </Link>
         </div>

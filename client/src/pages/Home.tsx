@@ -46,9 +46,9 @@ export default function Home() {
               </p>
               
               <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-                <Link href="/request-demo">
+                <Link href="/contact">
                   <Button size="lg" className="h-14 px-8 text-lg bg-primary text-primary-foreground hover:bg-primary/90 shadow-[0_0_20px_rgba(0,212,170,0.4)]">
-                    Request a Demo <ArrowRight className="ml-2 w-5 h-5" />
+                    Partner with Us <ArrowRight className="ml-2 w-5 h-5" />
                   </Button>
                 </Link>
                 <Link href="/how-it-works">
@@ -219,13 +219,13 @@ export default function Home() {
            <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(0,212,170,0.15)_0%,transparent_60%)]" />
         </div>
         <div className="container relative z-10 px-6 text-center">
-          <h2 className="text-4xl md:text-6xl font-bold text-white mb-6">Ready to Quantum-Proof Your Security?</h2>
+          <h2 className="text-4xl md:text-6xl font-bold text-white mb-6">Invest in the Future of Security</h2>
           <p className="text-xl text-muted-foreground mb-10 max-w-2xl mx-auto">
-            Schedule a technical demonstration with our engineering team to see Analog Guard in action.
+            We are pioneering physics-based encryption. Connect with our team to explore partnership and investment opportunities.
           </p>
-          <Link href="/request-demo">
+          <Link href="/contact">
             <Button size="lg" className="h-16 px-10 text-xl bg-primary text-primary-foreground hover:bg-primary/90 shadow-[0_0_30px_rgba(0,212,170,0.4)]">
-              Request a Demo
+              Contact Us
             </Button>
           </Link>
         </div>
