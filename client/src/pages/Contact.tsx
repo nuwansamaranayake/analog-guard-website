@@ -11,6 +11,7 @@ import { zodResolver } from "@hookform/resolvers/zod";
 import * as z from "zod";
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "@/components/ui/form";
 import { useToast } from "@/hooks/use-toast";
+import { useMutation } from "@tanstack/react-query";
 
 const formSchema = z.object({
   name: z.string().min(2, "Name must be at least 2 characters"),
@@ -33,13 +34,40 @@ export default function Contact() {
     },
   });
 
+  const mutation = useMutation({
+    mutationFn: async (values: z.infer<typeof formSchema>) => {
+      const response = await fetch("/api/contact", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(values),
+      });
+      
+      if (!response.ok) {
+        throw new Error("Failed to submit form");
+      }
+      
+      return response.json();
+    },
+    onSuccess: () => {
+      toast({
+        title: "Message Sent",
+        description: "Thank you for reaching out. Our team will contact you shortly.",
+      });
+      form.reset();
+    },
+    onError: () => {
+      toast({
+        title: "Error",
+        description: "Failed to send message. Please try again later.",
+        variant: "destructive",
+      });
+    },
+  });
+
   function onSubmit(values: z.infer<typeof formSchema>) {
-    console.log(values);
-    toast({
-      title: "Message Sent",
-      description: "Thank you for reaching out. Our team will contact you shortly.",
-    });
-    form.reset();
+    mutation.mutate(values);
   }
 
   return (
@@ -185,8 +213,13 @@ export default function Contact() {
                         )}
                       />
 
-                      <Button type="submit" size="lg" className="w-full bg-primary text-primary-foreground hover:bg-primary/90">
-                        Send Message
+                      <Button 
+                        type="submit" 
+                        size="lg" 
+                        className="w-full bg-primary text-primary-foreground hover:bg-primary/90"
+                        disabled={mutation.isPending}
+                      >
+                        {mutation.isPending ? "Sending..." : "Send Message"}
                       </Button>
                     </form>
                   </Form>

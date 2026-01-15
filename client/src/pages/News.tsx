@@ -21,18 +21,39 @@ export default function News() {
       link: "#"
     },
     {
-      date: "July 3, 2024",
+      date: "February 06, 2025",
+      title: "Continuation Patent Application Published (US 2025/0047485)",
+      summary: "Signal Advance announced the publication of its Continuation Patent Application US 2025/0047485, further strengthening the intellectual property moat around its core analog encryption technology.",
+      source: "Signal Advance News",
+      link: "https://www.signaladvance.com/wp-content/uploads/2021/03/Signal%20Advance%20YE%202020%20Financials%20-%2031MAR21.pdf"
+    },
+    {
+      date: "October 22, 2024",
+      title: "US Patent Issued: Signal Protection and Retrieval by Non-Linear Analog Modulation",
+      summary: "The US Patent Office has officially issued US Patent 12/126,170 for 'Signal Protection and Retrieval by Non-Linear Analog Modulation', the foundational technology behind Analog Guard.",
+      source: "Signal Advance News",
+      link: "https://www.signaladvance.com/wp-content/uploads/2021/03/Signal%20Advance%20YE%202020%20Financials%20-%2031MAR21.pdf"
+    },
+    {
+      date: "July 03, 2024",
       title: "USPTO Issues Notice of Allowance for Core Analog Guard Technology",
-      summary: "The United States Patent and Trademark Office has issued a Notice of Allowance for the company's utility application covering the fundamental nonlinear analog modulation technology.",
+      summary: "The United States Patent and Trademark Office has issued a Notice of Allowance for the company's utility application (18/621,838), marking a critical milestone in securing proprietary rights.",
       source: "USPTO",
-      link: "#"
+      link: "https://www.signaladvance.com/wp-content/uploads/2021/03/Signal%20Advance%20YE%202020%20Financials%20-%2031MAR21.pdf"
     },
     {
       date: "March 29, 2024",
-      title: "Signal Advance Files International PCT Application for Global Encryption Platform",
-      summary: "Company files International PCT application PCT/US2024/022278, initiating the process for global intellectual property protection for its breakthrough cybersecurity platform.",
+      title: "Signal Advance Files Utility and International PCT Applications",
+      summary: "Company files U.S. Utility Application (18/621,838) and International PCT Application (PCT/US2024/022278), initiating the process for global intellectual property protection.",
       source: "Signal Advance IR",
-      link: "#"
+      link: "https://www.signaladvance.com/wp-content/uploads/2021/03/Signal%20Advance%20YE%202020%20Financials%20-%2031MAR21.pdf"
+    },
+    {
+      date: "March 09, 2021",
+      title: "Signal Advance Announces Development of Analog Guard Encryption",
+      summary: "Signal Advance takes the first major steps toward developing Analog Guard, an encryption technology expected to virtually eliminate remote hacking by exploiting proprietary temporal shift technology.",
+      source: "Accesswire",
+      link: "https://www.signaladvance.com/wp-content/uploads/2021/03/Cybersecurity%20Press%20Release%2009MAR21.pdf"
     }
   ];
 
