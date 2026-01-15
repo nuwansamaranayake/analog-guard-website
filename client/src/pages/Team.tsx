@@ -7,46 +7,26 @@ export default function Team() {
       name: "Dr. Chris M. Hymel, Ph.D.",
       role: "President, CEO, Treasurer",
       image: "https://www.signaladvance.com/wp-content/uploads/2015/12/Head-Shot-Hymel_Zoom-in-1.jpg",
-      bio: "Founder of Signal Advance (since 1992) with a Ph.D. in Biomedical Sciences and degrees in Electrical Engineering from Texas A&M. Developed the proprietary Signal Advance technology. 2012 Innovator of the Year and 2015 Inventor of the Year.",
+      bio: "Founder of Signal Advance (since 1992). B.S./M.E. in Electrical Engineering from Texas A&M, Ph.D. in Biomedical Sciences. Experienced entrepreneur, engineering/scientific consultant, and technical manager. Author of scientific publications and holder of multiple patents including company's core IP. Named 2012 Innovator of the Year (Oklahoma Bar Association) and 2015 Inventor of the Year (State Bar of Texas IP Section).",
       tags: ["Founder", "Ph.D.", "Inventor"]
     },
     {
       name: "Ron A. Stubbers, B.S., MBA",
-      role: "Vice President, Director",
+      role: "Vice President, COO, Director",
       image: "https://www.signaladvance.com/wp-content/uploads/2015/12/R-Stubbers-2.jpg",
-      bio: "Expert in engineering and production management for early-stage technology companies. Specializes in global client fulfillment, quality control, and regulatory compliance. Holds multiple patents.",
+      bio: "Held engineering and production management positions in startups and early-stage companies. Experienced in product development, production, worldwide client fulfillment, quality control, and regulatory requirements. Holds multiple patents and an MBA with a bachelor's degree in Electrical Engineering.",
       tags: ["Engineering", "Operations", "MBA"]
     },
     {
       name: "Richard Seltzer, J.D., LL.M.",
       role: "Secretary, Director",
       image: "https://www.signaladvance.com/wp-content/uploads/2015/12/dick_Seltzer-final.jpg",
-      bio: "Licensed attorney and approved mediator with over 30 years of experience in corporate and tax law, M&A, and business litigation. Serves on multiple corporate boards.",
+      bio: "Licensed attorney and approved mediator in the State of Texas. LL.M. in Taxation. Experienced in corporate and tax law, mergers and acquisitions, contract/license negotiations, and business litigation. Lectures on general business law matters as an invited speaker.",
       tags: ["Legal", "Strategy", "Governance"]
-    },
-    {
-      name: "Steven M. Kurzet",
-      role: "Business Development",
-      // No image found on site, keeping placeholder style or removing if desired.
-      // The prompt said "get images... as that is the parent company".
-      // I'll leave him but use a generic fallback if I don't have a URL, or maybe remove him if he's not on the main page I found.
-      // He was in the previous spec but not on the page I just fetched (unless he is further down or I missed him).
-      // The fetch showed: Hymel, Stubbers, Seltzer, Gary Bucek, Herbert Joe, Hue-Teh Shih, Michael Watson, Malcolm Skolnick, Jonathan Ring.
-      // Steven Kurzet was not in the fetched text. I will replace him with Malcolm Skolnick or just keep the main 3 for now, or add the others.
-      // Let's stick to the main 3 executives found with images for the "Leadership" section to ensure high quality.
-      image: null, 
-      bio: "Over 25 years of early-stage business development experience at the C-level. 15+ years in investment banking and structured finance.",
-      tags: ["Finance", "Strategy"]
     }
   ];
 
-  // Filter out Steven if he has no image, or keep him with placeholder?
-  // I will replace Steven with Malcolm Skolnick who is listed as Secretary/Director in search results (though Seltzer is also listed).
-  // Actually, let's just use the 3 images I found + Dr. Skolnick if I can find an image?
-  // The fetch didn't show an image for Skolnick clearly linked in the text snippet (it showed Seltzer's).
-  // I'll stick to the 3 with images for the primary visual impact.
-
-  const visibleLeadership = leadership.slice(0, 3);
+  const visibleLeadership = leadership;
 
   return (
     <Layout>

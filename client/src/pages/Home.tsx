@@ -109,7 +109,7 @@ export default function Home() {
                 <span className="text-accent">For the Quantum Era</span>
               </h2>
               <p className="text-muted-foreground text-lg mb-8 leading-relaxed">
-                As a division of Signal Advance Inc. (OTC: SIGL), Analog Guard is uniquely positioned to solve the $10T global cybercrime problem. Our proprietary technology shifts the paradigm from mathematical complexity to physical signal modulation.
+                As part of Signal Advance Inc. (OTC: SIGL), Analog Guard, Inc. is uniquely positioned to solve the $10.5T global cybercrime problem. Our proprietary PLTNM technology shifts the paradigm from mathematical complexity to physical signal modulation—protecting blockchain, encryption, and critical infrastructure where current methods will fail.
               </p>
               
               <div className="space-y-6">
@@ -118,16 +118,16 @@ export default function Home() {
                     <CheckCircle2 className="w-5 h-5 text-primary" /> Patent Dominance
                   </h3>
                   <p className="text-muted-foreground">
-                    Secured "Track One" US Patent allowance in record time. Filed 4 continuation patents to broaden claims and international applications for global defense markets.
+                    Secured "Track One" US Patent 12,126,720 in record time. Filed international PCT application, continuation patents, and CIP applications. Global patents in China, Mexico, Europe (France, Germany, UK, Italy, Spain, Ireland, Switzerland), and India.
                   </p>
                 </div>
                 
                 <div className="bg-background/50 border border-white/10 p-6 rounded-xl hover:border-primary/50 transition-colors">
                   <h3 className="text-xl font-bold text-white mb-2 flex items-center gap-2">
-                    <CheckCircle2 className="w-5 h-5 text-primary" /> Government Interest
+                    <CheckCircle2 className="w-5 h-5 text-primary" /> Federal Engagement
                   </h3>
                   <p className="text-muted-foreground">
-                    Active discussions with US Senate representatives regarding military applications. Pursuing non-dilutive funding through National Science Foundation (NSF) grants.
+                    Private meetings with Congressmen Pete Sessions (TX) and Don Bacon (NE) on defense applications. NSF proposal submitted for non-dilutive seed funding. Analog Guard, Inc. subsidiary formed January 2026 to enable strategic investment.
                   </p>
                 </div>
               </div>
